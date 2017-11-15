@@ -1,5 +1,5 @@
 # ISearchProduct
-Реализация данного интерфейса возвращается в [методе поиска по товарам](https://github.com/Mistand/Digiseller.Core/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%BF%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%D0%BC). Имеет следующие свойства:
+Реализация данного интерфейса возвращается в [методе поиска по товарам](https://github.com/Mistand/Digiseller.Client.Core/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%BF%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%D0%BC). Имеет следующие свойства:
 - [`IPagination`](#ipagination) Pagination - пагинация, постраничный вывод
 - `IEnumerable` [`IProduct`](#iproduct) Products - товары
 ***
