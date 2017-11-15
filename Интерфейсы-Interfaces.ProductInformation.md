@@ -1,5 +1,5 @@
 # IProduct
-Полное описание товара из системы Digiseller. Возвращается в [методе получения описания товара](https://github.com/Mistand/Digiseller.Core/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-getfullproductinformation)
+Полное описание товара из системы Digiseller. Возвращается в [методе получения описания товара](https://github.com/Mistand/Digiseller.Client.Core/wiki/%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0#%D0%9E%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0-getfullproductinformation)
 
 Имеет следующие свойства:
 - `int` Id - идентификатор в системе Digiseller
@@ -14,7 +14,7 @@
 - [`IPriceList`](#ipricelist)
 - `IEnumerable` [`IProductImage`](#iproductimage) Images - коллекция изображений товара
 - `IEnumerable` [`IProductVideo`](#iproductvideo) Videos - коллекция видео товара
-- [`ProductType`](https://github.com/Mistand/Digiseller.Core/wiki/Enums#producttype) Type - тип товара
+- [`ProductType`](https://github.com/Mistand/Digiseller.Client.Core/wiki/Enums#producttype) Type - тип товара
 - [`IProductText`](#iproducttext) Text - если тип товара "Text" - здесь будет содержаться информация о содержимом
 - [`IProductFile`](#iproductfile) File - если тип товара "File" - здесь будет содержаться информация о содержимом
 - [`ICategory`](#icategory) Category - информация о категории. Путь от главной страницы до текущей
@@ -103,7 +103,7 @@
 Описание видео товара
 
 Имеет следующие свойства:
-- [`VideoType`](https://github.com/Mistand/Digiseller.Core/wiki/Enums#videotype) Type - тип видео
+- [`VideoType`](https://github.com/Mistand/Digiseller.Client.Core/wiki/Enums#videotype) Type - тип видео
 - `string` Id - идентификатор видео
 - `string` UrlImagePreview - ссылка на изображение-предосмотр
 ***
