@@ -1,5 +1,5 @@
 # IProductRepository 
-Реализация данного интерфейса возвращается в [методе получения товаров из категории](https://github.com/Mistand/Digiseller.Core/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B-%D0%B8%D0%B7-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8). Имеет следующие свойства:
+Реализация данного интерфейса возвращается в [методе получения товаров из категории](https://github.com/Mistand/Digiseller.Client.Core/wiki/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B-%D0%B8%D0%B7-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8). Имеет следующие свойства:
 - `IEnumerable` [`IProduct`](#iproduct) Goods - товары категории
 - [`IPagination`](#ipagination) Pagination - пагинация
 - [`ICategory`](#icategory) Category - категория
@@ -14,7 +14,7 @@
 - `decimal` BasePrice - базовая стоимость товара
 - `string` BaseCurrency - базовая валюта товара
 - `int` PartnerComission - партнёрская комиссия (проценты)
-- [`ProductCollectionType`](https://github.com/Mistand/Digiseller.Core/wiki/Enums#productcollectiontype) Collection - тип содержимого товара
+- [`ProductCollectionType`](https://github.com/Mistand/Digiseller.Client.Core/wiki/Enums#productcollectiontype) Collection - тип содержимого товара
 - `bool` InStock - товар в наличии
 - `int` CountInStock - количество товара в наличии. Обратите внимание, что данное свойство будет заполняться только при согласовании с технической поддержкой Digiseller
 ***
